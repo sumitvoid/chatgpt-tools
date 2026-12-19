@@ -18,11 +18,6 @@
 curl -fsSL https://raw.githubusercontent.com/sumitvoid/chatgpt-tools/main/install.sh | sh
 ```
 
-**Windows (PowerShell)**
-```powershell
-wsl -e sh -c "curl -fsSL https://raw.githubusercontent.com/sumitvoid/chatgpt-tools/main/install.sh | sh"
-```
-
 **Start Using**
 ```sh
 chatgpt
